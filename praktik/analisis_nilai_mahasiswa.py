@@ -13,6 +13,19 @@ def nilai_lulus(data, batas=60):
 # Data nilai mahasiswa
 nilai = [78, 55, 90, 67, 60, 82, 45, 71, 88, 59]
 lulus = nilai_lulus(nilai)
+# Mengakses data berdasarkan indeks
+print(f"Nilai pertama  : {nilai[0]}")
+print(f"Nilai terakhir : {nilai[-1]}")
+
+# Mengurutkan data
+data_urut = nilai.copy()
+data_urut.sort()
+print(f"Data terurut   : {data_urut}")
+
+# Menghapus elemen
+data_hapus = nilai.copy()
+data_hapus.remove(45)
+print(f"Setelah hapus  : {data_hapus}")
 
 print(f"Data          : {nilai}")
 print(f"Banyak data   : {len(nilai)}")
