@@ -13,6 +13,7 @@ def nilai_lulus(data, batas=60):
 # Data nilai mahasiswa
 nilai = [78, 55, 90, 67, 60, 82, 45, 71, 88, 59]
 lulus = nilai_lulus(nilai)
+
 # Mengakses data berdasarkan indeks
 print(f"Nilai pertama  : {nilai[0]}")
 print(f"Nilai terakhir : {nilai[-1]}")
